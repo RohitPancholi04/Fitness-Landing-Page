@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fitness Trainer</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h1>FitLife Coach</h1>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#cta">Join Now</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <h2>Transform Your Body & Life</h2>
+      <p>Join our fitness coaching to achieve your health goals.</p>
+    </div>
+  </header>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="service-list">
+      <div class="service">Personal Training</div>
+      <div class="service">Group Workouts</div>
+      <div class="service">Nutrition Plans</div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <h2>Weekly Schedule</h2>
+    <table>
+      <tr>
+        <th>Day</th><th>Morning</th><th>Evening</th>
+      </tr>
+      <tr>
+        <td>Monday</td><td>Yoga</td><td>HIIT</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td><td>Cardio</td><td>Strength</td>
+      </tr>
+      <tr>
+        <td>Friday</td><td>Pilates</td><td>Kickboxing</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="testimonials">
+    <h2>Testimonials</h2>
+    <div class="testimonial" id="testimonialBox">
+      <p>"This program changed my life! Highly recommended."</p>
+      <span>- Rohit</span>
+    </div>
+    <button onclick="nextTestimonial()">Next</button> 
+  </section>
+
+  <section id="cta">
+    <h2>Ready to Start?</h2>
+    <p>Join now and get your first week free!</p>
+    <button class="btn" onclick="openForm()">Join Now</button>
+  </section>
+
+  <footer>
+    <p>© 2025 FitLife Coach. All rights reserved.</p>
+  </footer>
+
+
+  <!-- Popup Form Modal -->
+<div id="formModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeForm()">&times;</span>
+    <h2>Join Now</h2>
+    <form id="joinForm" onsubmit="submitForm(event)">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <input type="tel" name="phone" placeholder="Your Phone Number" required />
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </div>
+</div>
+
+  <script src="index.js"></script>
+
+</body>
+</html>
